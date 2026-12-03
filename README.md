@@ -13,7 +13,7 @@ Computation can be long and heavy, and that is one of the reasons why you perfor
 
 ## Attribution and Licensing
 
-This repository contains my independently completed GROMACS molecular dynamics simulation tutorials, including simulation outputs, analytical results, modified input files and personal interpretations.
+This repository contains my independently completed GROMACS molecular dynamics simulation tutorials, including simulation outputs, analytical results, input files and personal interpretations.
 
 **Original tutorial:** GROMACS Tutorials – Justin A. Lemkul
 
