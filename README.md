@@ -9,7 +9,7 @@ Why GROMACS?
 It is best to learn the fundamental steps via Lemkul's tutorials and the GROMACS documentations before moving on with OpenMM and other platforms. GROMACS is also free and open source, so you could improve it further according to your vision. 
 
 The tutorial is available for everyone to practice, so why should I post these files? 
-Computation can be long and heavy, and that is one of the reasons why you perform GROMACS through CLI and simple commands without needing for much GUI. These files can help you run analysis quicker, ergo results quicker. 
+Computation can be long and heavy, and that is one of the reasons why you perform GROMACS through CLI and simple commands without needing for much GUI. But for people needing a bypass to the computation time invested in projects, these files can help you run analysis quicker using the XMgrace data analyser. 
 
 ## Attribution and Licensing
 
