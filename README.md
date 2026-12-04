@@ -27,8 +27,8 @@ My contributions to this repository include:
 
 - Independent execution of molecular dynamics simulations.
 - Modifications to simulation input parameters, where applicable.
-- Analysis and visualisation of simulation results.
-- Personal documentation, observations and interpretations.
+- Analysis of simulation results.
+- observations and interpretations.
 
 Original tutorial materials remain attributed to their respective authors. My contributions are also made available under the CC BY 4.0 licence, unless otherwise specified.
 
