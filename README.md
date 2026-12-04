@@ -1,6 +1,6 @@
 # Gromacs-tutorial-files---lysozyme
 This consists of GROMACs pre and post simulation files of lysozyme in water. 
-This repository contains files post simulation and compute of lysozyme in water tutorial from Justin A. Lemkul and team from Virginia Tech Department of Biochemistry. It consists of Input files, forcefield file, analysis, and results as per instructions provided in the main tutorial page (http://www.mdtutorials.com/gmx/)
+This repository contains files post simulation of lysozyme in water tutorial from Justin A. Lemkul and team from Virginia Tech Department of Biochemistry. It consists of Input files, forcefield file, analysis, and results as per instructions provided in the main tutorial page (http://www.mdtutorials.com/gmx/)
 
 How to install GROMACS?
 GROMACS installation of the package can be done via conda miniforge making it easier to initiate each time you want to access GROMACS via command terminal
